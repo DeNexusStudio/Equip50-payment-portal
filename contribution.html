@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribution | Equip50</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="contribution">
+<header class="portal-header">
+  <div class="container portal-header-inner">
+    <a href="index.html" aria-label="Equip50 Payment Portal">
+      <img class="portal-logo" data-logo src="assets/images/Logo.png" alt="Equip50 Logo">
+    </a>
+    <div class="secure-label"><span class="secure-dot">✓</span> Secure Payment Portal</div>
+  </div>
+</header>
+<main class="portal-main"><div class="container">
+<div class="portal-heading"><div class="eyebrow">Equip50 Payment Portal</div><h1>Contribution Amount</h1><p>Select the amount or Custom your prefer Amount.</p></div>
+<section class="portal-card">
+<div class="card-head"><div><h2>Select Amount</h2><p>Choose a suggested amount or enter a custom amount.</p></div><span class="step">STEP 2 OF 4</span></div>
+<div class="field"><label for="contributionAmount">Contribution Amount <span class="required">*</span></label>
+<select id="contributionAmount" class="portal-select"><option value="">Select contribution amount</option><option value="100000">₦100,000</option><option value="200000">₦200,000</option><option value="400000">₦400,000</option><option value="600000">₦600,000</option><option value="800000">₦800,000</option><option value="custom">Custom Amount</option></select></div>
+<div class="field" id="customAmountWrap" style="display:none"><label for="customAmount">Custom Amount</label><input id="customAmount" type="number" min="1000" step="1000" placeholder="Enter amount in Naira"></div>
+<div class="error" data-amount-error></div>
+<div class="summary"><div class="summary-row"><span>Contributor</span><strong data-summary-name>—</strong></div><div class="summary-row"><span>Email</span><strong data-summary-email>—</strong></div><div class="summary-row"><span>Engagement</span><strong data-summary-type>—</strong></div><div class="summary-row"><span>Amount</span><strong data-selected-amount>—</strong></div></div>
+<div class="actions"><button class="btn btn-secondary" onclick="history.back()" type="button">← Back</button><button class="btn btn-primary" data-continue type="button">Continue to Payment →</button></div>
+</section></div></main>
+<footer class="portal-footer">
+  <div class="container">© <span data-year>2026</span> Equip50 Initiative</div>
+</footer>
+<script src="js/main.js"></script><script src="js/session.js"></script><script src="js/contribution.js"></script>
+</body></html>

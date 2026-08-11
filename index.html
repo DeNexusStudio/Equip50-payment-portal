@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equip50 Payment Portal</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="home">
+<header class="portal-header">
+  <div class="container portal-header-inner">
+    <a href="index.html" aria-label="Equip50 Payment Portal">
+      <img class="portal-logo" data-logo src="assets/images/Logo.png" alt="Equip50 Logo">
+    </a>
+    <div class="secure-label"><span class="secure-dot">✓</span> Secure Payment Portal</div>
+  </div>
+</header>
+<main class="portal-main"><div class="container">
+<div class="portal-heading"><div class="eyebrow">Equip50 Initiative</div><h1>Support Equip50</h1><p>Complete your details to make a sponsorship contribution or register your interest in partnering with Equip50.</p></div>
+<div class="banner"><img src="assets/images/Banner.png" alt="Equip50 banner placeholder"></div>
+<section class="portal-card">
+<div class="card-head"><div><h2>Your Information</h2><p>These details will appear on your payment record.</p></div><span class="step">STEP 1 OF 4</span></div>
+<form id="personal-form" novalidate>
+<div class="grid-2">
+<div class="field"><label>Full Name <span class="required">*</span></label><input name="fullName" required placeholder="Enter your full name"><div class="error">Full name is required.</div></div>
+<div class="field"><label>Email Address <span class="required">*</span></label><input name="email" type="email" required placeholder="you@example.com"><div class="error">Email address is required.</div></div>
+<div class="field"><label>Phone Number <span class="required">*</span></label><input name="phone" required placeholder="+234..."><div class="error">Phone number is required.</div></div>
+<div class="field"><label>Organization / Company</label><input name="organization" placeholder="Optional"></div>
+<div class="field"><label>Country <span class="required">*</span></label><input name="country" value="Nigeria" required><div class="error">Country is required.</div></div>
+<div class="field"><label>City</label><input name="city" placeholder="Optional"></div>
+</div>
+<div class="field"><label>How would you like to engage? <span class="required">*</span></label>
+<select name="contributionType" required><option value="">Select an option</option><option value="sponsorship">I want to sponsor Equip50</option><option value="partnership">I want to partner with Equip50</option></select>
+<div class="error">Please select an engagement option.</div></div>
+<div class="actions"><button class="btn btn-primary" type="submit">Continue to Contribution →</button></div>
+</form>
+</section></div></main>
+<footer class="portal-footer">
+  <div class="container">© <span data-year>2026</span> Equip50 Initiative</div>
+</footer>
+<script src="js/main.js"></script><script src="js/session.js"></script><script src="js/index.js"></script>
+</body></html>
