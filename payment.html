@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment | Equip50</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="payment">
+<header class="portal-header">
+  <div class="container portal-header-inner">
+    <a href="index.html" aria-label="Equip50 Payment Portal">
+      <img class="portal-logo" data-logo src="assets/images/Logo.png" alt="Equip50 Logo">
+    </a>
+    <div class="secure-label"><span class="secure-dot">✓</span> Secure Payment Portal</div>
+  </div>
+</header>
+<main class="portal-main"><div class="container">
+<div class="portal-heading"><div class="eyebrow">Equip50 Payment Portal</div><h1>Choose Payment Method</h1><p>Select online payment or bank transfer.</p></div>
+<section class="portal-card">
+<div class="card-head"><div><h2>Payment</h2><p>Review your contribution before paying.</p></div><span class="step">STEP 3 OF 4</span></div>
+<div class="summary"><div class="summary-row"><span>Name</span><strong data-pay-name>—</strong></div><div class="summary-row"><span>Email</span><strong data-pay-email>—</strong></div><div class="summary-row"><span>Engagement</span><strong data-pay-type>—</strong></div><div class="summary-row"><span>Amount</span><strong data-pay-amount>—</strong></div><div class="summary-row"><span>Reference</span><strong data-pay-ref>—</strong></div></div>
+<div class="payment-methods">
+<label class="method selected" data-method="online"><input type="radio" name="method" checked><div class="method-title">Pay Online</div><div class="method-desc">Pay securely through Flutterwave.</div></label>
+<label class="method" data-method="transfer"><input type="radio" name="method"><div class="method-title">Bank Transfer</div><div class="method-desc">Copy the account details and transfer manually.</div></label>
+</div>
+<div class="bank-panel" data-bank-panel><h3>Bank Transfer Details</h3><p>Transfer your exact contribution amount to the account below.</p>
+<div class="account-row"><label>Bank</label><div class="account-box"><strong data-bank-name>YOUR BANK NAME</strong></div></div>
+<div class="account-row"><label>Account Name</label><div class="account-box"><strong data-account-name>EQUIP50 INITIATIVE</strong></div></div>
+<div class="account-row"><label>Account Number</label><div class="account-box"><span class="account-number" data-account-number>0000000000</span><button class="copy-btn" type="button" data-copy>Copy</button></div><div class="copy-success" data-copied>Account number copied.</div></div>
+<p><strong>Transfer narration:</strong> <span data-transfer-instructions>Use your full name as the transfer narration/reference.</span></p></div>
+<div class="alert error" data-payment-alert></div>
+<div class="actions"><button class="btn btn-secondary" onclick="history.back()" type="button">← Back</button><button class="btn btn-primary" data-pay type="button">Pay Online with Flutterwave</button></div>
+</section></div></main>
+<footer class="portal-footer">
+  <div class="container">© <span data-year>2026</span> Equip50 Initiative</div>
+</footer>
+<script src="https://checkout.flutterwave.com/v3.js"></script><script src="js/main.js"></script><script src="js/session.js"></script><script src="js/payment.js"></script>
+</body></html>
